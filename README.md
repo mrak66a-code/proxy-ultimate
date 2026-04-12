@@ -10,7 +10,7 @@
 [![Async](https://img.shields.io/badge/Async-aiohttp-purple.svg)]()
 
 *Parse 130+ sources, validate with 500+ concurrent connections, enrich with GeoIP, export by country*
-*Author: mrak66 | Telegram channel: @allwersia*
+**Author: mrak66 | Telegram channel: @allwersia**
 
 [Quick Start](#-quick-start) • [Features](#-features) • [Usage](#-usage) • [API](#-web-api) • [Sources](#-sources)
 
