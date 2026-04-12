@@ -1,8 +1,3 @@
-
-
----
-
-````markdown
 <div align="center">
 
 # 🔍 Proxy Ultimate
@@ -49,7 +44,7 @@
 pip install aiohttp rich aiosqlite
 
 # Clone and run
-git clone https://github.com/YOUR_USERNAME/proxy-ultimate.git
+git clone https://github.com/mrak66a-code/proxy-ultimate.git
 cd proxy-ultimate
 python proxy_ultimate.py
 ```
@@ -372,4 +367,13 @@ MIT License. Use freely for personal and commercial projects.
 ⭐ Star this repo if you find it useful!
 
 </div>
-````
+```
+
+**Сохрани файл** и в терминале:
+
+```bash
+git add README.md
+git commit -m "Fix README - remove code block wrapper"
+git push
+```
+
