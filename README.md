@@ -369,11 +369,5 @@ MIT License. Use freely for personal and commercial projects.
 </div>
 ```
 
-**Сохрани файл** и в терминале:
 
-```bash
-git add README.md
-git commit -m "Fix README - remove code block wrapper"
-git push
-```
 
