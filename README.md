@@ -2,7 +2,7 @@
 
 # 🔍 Proxy Ultimate
 
-**Author: mrak66 | Telegram channel:** [![ALLWESIA]([https://www.python.org/downloads/](https://t.me/allwersia))
+**Author: mrak66 | Telegram channel:** [![ALLWESIA](https://t.me/allwersia)
 
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
